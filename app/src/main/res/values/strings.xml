@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">PP2</string>
+
+    <string name="hint_codigo">Código</string>
+    <string name="hint_titulo">Título</string>
+    <string name="hint_autor">Autor</string>
+    <string name="hint_precio">Precio</string>
+
+    <string name="btn_mostrar">Mostrar Información</string>
+    <string name="btn_limpiar">Limpiar</string>
+
+    <string name="menu_nuevo">Nuevo</string>
+    <string name="menu_info">Información</string>
+    <string name="menu_salir">Salir</string>
+
+    <string name="ctx_color">Cambiar color</string>
+    <string name="ctx_limpiar">Limpiar texto</string>
+    <string name="ctx_mostrarmensaje">Mostrar mensaje</string>
+    <string name="ctx_mensaje">Segundo parcial practico</string>
+
+    <string name="student_info">Estudiante: [Marco Pomares/92420052]</string>
+</resources>
